@@ -1,0 +1,15 @@
+<svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_693_158)">
+<mask id="mask0_693_158" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="19" height="19">
+<path d="M19 0H0V19H19V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_693_158)">
+<path d="M9.991 16.4743C9.72183 16.5693 9.2785 16.5693 9.00933 16.4743C6.7135 15.6905 1.5835 12.4209 1.5835 6.87927C1.5835 4.43302 3.55475 2.45386 5.98516 2.45386C7.426 2.45386 8.70058 3.15052 9.50016 4.22719C10.2997 3.15052 11.5822 2.45386 13.0152 2.45386C15.4456 2.45386 17.4168 4.43302 17.4168 6.87927C17.4168 12.4209 12.2868 15.6905 9.991 16.4743Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_693_158">
+<rect width="19" height="19" fill="white"/>
+</clipPath>
+</defs>
+</svg>
